@@ -20,7 +20,7 @@ Curso Ciência de Dados e Sistemas de Informação, tenho a certificação Data 
 | Projeto | O que resolve | Stack |
 |---|---|---|
 | 🔗 **[elo-copiloto-suporte](https://github.com/IsantoDev/elo-copiloto-suporte)** | Copiloto de suporte de ERP: pipeline de chamados com checagens de qualidade, sugestão de módulo por kNN (65% de acerto x 36% da linha de base), risco de SLA (AUC 0,84) e RAG com fontes em LLM local. Nenhum texto de chamado vai para IA externa. | Python · PostgreSQL · pgvector · FastAPI · Ollama |
-| 🏭 **[industria-preditiva](https://github.com/IsantoDev/industria-preditiva)** | Manutenção preditiva: prevê falha de máquina a partir de sensores (AI4I 2020, dataset sintético). Análise exploratória, teste de hipótese, engenharia de atributos, Gradient Boosting com limiar por custo e API. [Demo](https://industria-preditiva.onrender.com). | Python · SQL · pandas · scikit-learn |
+| 🏭 **[industria-preditiva](https://github.com/IsantoDev/industria-preditiva)** | Manutenção preditiva: prevê falha de máquina a partir de sensores (AI4I 2020, dataset sintético). Análise exploratória, teste de hipótese, engenharia de atributos, Gradient Boosting com limiar por custo escolhido no treino (recall de 82% e precisão de 97% no teste) e API. [Demo](https://industria-preditiva.onrender.com). | Python · SQL · pandas · scikit-learn |
 | 🛰️ **[pipeline-sentinela](https://github.com/IsantoDev/pipeline-sentinela)** | Monitor de serviços e integrações: status HTTP e latência, histórico em SQL, classificação por SLA e alerta no Teams. | Python · SQLite · Docker · pytest · GitHub Actions |
 
 ### 🛠️ Stack
