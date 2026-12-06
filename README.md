@@ -1,5 +1,5 @@
 <h1 align="center">Igor Santos</h1>
-<p align="center">Ciência de Dados · Análise de Dados e BI · IA aplicada · Goiânia/GO</p>
+<p align="center">Dados & IA aplicada | Machine Learning, RAG, avaliação e segurança de LLMs | SQL, Python, Power BI | Graduando em Ciência de Dados e Sistemas de Informação · Goiânia/GO</p>
 
 ---
 
